@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+adaption>=0.16.0
+python-dotenv
+pydantic
+pydantic-settings
+psutil
+numpy
+pandas
+scikit-learn
+httpx
+sqlalchemy
+psycopg[binary]
+docker
+streamlit
+plotly
+pytest
+prometheus-client
+scikit-learn numpy
+docker>=7.1.0
+streamlit
+plotly
